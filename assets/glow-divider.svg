@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10" role="img" aria-label="Animated cyber cyan divider">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
+      <stop offset="20%" stop-color="#1E3A8A" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#1E3A8A" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .pulse {
+        animation: slide 3.6s ease-in-out infinite;
+      }
+      .center-dot {
+        animation: breathe 2.4s ease-in-out infinite;
+        transform-origin: 600px 5px;
+      }
+      @keyframes slide {
+        0% {
+          transform: translateX(-260px);
+          opacity: 0;
+        }
+        15% {
+          opacity: 1;
+        }
+        85% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateX(1200px);
+          opacity: 0;
+        }
+      }
+      @keyframes breathe {
+        0%, 100% {
+          opacity: 0.45;
+          transform: scaleX(0.8);
+        }
+        50% {
+          opacity: 1;
+          transform: scaleX(1.35);
+        }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="4" width="1200" height="2" rx="1" fill="url(#trackGrad)" />
+  <rect class="pulse" x="0" y="3.5" width="240" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)" />
+  <rect class="center-dot" x="560" y="3" width="80" height="4" rx="2" fill="#38BDF8" filter="url(#glow)" />
+</svg>

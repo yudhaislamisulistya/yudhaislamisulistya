@@ -1,113 +1,125 @@
-<h3 align="center"><img src='https://raw.githubusercontent.com/seanprashad/slackmoji/master/emoji/blob/blob-thumbs-up-gif.gif' height="30px"> Hi there! I'm Yudha Islami Sulistya</h3>
-<p align="center" style="font-style: italic;">Interest Machine Learning Engineer and Software Engineer</p>
-
-## Let's connect and chat! :school:                 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Yudha%20Islami%20Sulistya&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Machine%20Learning%20Engineer&descAlignY=62&descSize=18" width="100%" alt="Yudha Islami Sulistya header banner" />
+</div>
 
 <p align="center">
+  <a href="https://github.com/yudhaislamisulistya">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=Software+Engineer+%26+Machine+Learning+Engineer;Telkom+University+Purwokerto+%7C+Indonesia;Building+AI%2FML+Systems%2C+Rust+Tools+%26+Full-Stack+Apps;Always+curious%2C+always+learning+%26+shipping!" alt="Animated typing introduction" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yudhaislamisulistya&label=Profile%20Views&color=06B6D4&style=for-the-badge" alt="Profile Views" />
+  &nbsp;
+  <a href="https://github.com/yudhaislamisulistya?tab=followers">
+    <img src="https://img.shields.io/github/followers/yudhaislamisulistya?label=Followers&style=for-the-badge&color=06B6D4&labelColor=0F172A&logo=github" alt="GitHub Followers" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.yudhaislamisulistya.my.id/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/yudhaislamisulistya/">
-    <img src="https://raw.githubusercontent.com/Quadrified/Quadrified/master/assets/svg/social/linkedin.svg" alt="npm" style="vertical-align:top; margin:4px">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/yudhaislamisulistya/">
-    <img src="https://raw.githubusercontent.com/Quadrified/Quadrified/master/assets/svg/social/instagram.svg" alt="npm" style="vertical-align:top; margin:4px">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://www.t.me/yudhaislamisulistya">
-    <img src="https://raw.githubusercontent.com/Quadrified/Quadrified/master/assets/svg/social/telegram.svg" alt="npm" style="vertical-align:top; margin:4px">
+  <a href="https://t.me/yudhaislamisulistya">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://www.twitter.com/yudhaislami">
-    <img src="https://raw.githubusercontent.com/Quadrified/Quadrified/master/assets/svg/social/twitter.svg" alt="npm" style="vertical-align:top; margin:4px">
+  <a href="https://x.com/yudhaislami">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
-  <a href="https://www.wa.me/+6285340472927">
-    <img src="https://raw.githubusercontent.com/Quadrified/Quadrified/master/assets/svg/social/whatsapp.svg" alt="npm" style="vertical-align:top; margin:4px">
+  <a href="https://wa.me/6285340472927">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
-# About Me
-- 👨‍🎓 I am a graduate of informatics engineering 
-- 📘 Now studying and deepening the field of machine learning
-- 💆 I feel good talking to other people about the world of technology
-- 👨 My personal experience, I put a lot on linkedin, check above
-- 🤷‍♂️ Curiosity is the most mysterious thing
+<img src="./assets/glow-divider.svg" width="100%" alt="divider" />
 
-# 📊 Github Stats
-![](https://komarev.com/ghpvc/?username=yudhaislamisulistya&color=dc143c)
-<br/>
-<a href="https://github.com/anuraghazra/github-readme-stats"><img alt="DenverCoder1's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=yudhaislamisulistya&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>
-<a href="https://github.com/anuraghazra/github-readme-stats"><img alt="DenverCoder1's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yudhaislamisulistya&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=html" height="192px"/></a>
-<br/>
+## 🚀 About Me
 
-# 🏆 my Trophy from Github
-[![trophy](https://github-profile-trophy.vercel.app/?username=yudhaislamisulistya&theme=onedark&row=2&column=8)](https://github.com/yudhaislamisulistya/github-profile-trophy)
+- 🎓 Graduate in Informatics Engineering, currently at **Telkom University Purwokerto**
+- 🤖 Focused on **Machine Learning Engineering** (including biomedical signal & multimodal ML research) and **Software Engineering**
+- 🛠️ Building fast, practical software across **Python, Rust, Go, TypeScript, Flutter, & Laravel**
+- 💬 Enjoy discussing technology, open-source, and sharing experience on [LinkedIn](https://www.linkedin.com/in/yudhaislamisulistya/) & [yudhaislamisulistya.my.id](https://www.yudhaislamisulistya.my.id/)
+- ✨ *"Curiosity is the most mysterious thing."*
 
-# 🔥 Streak Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yudhaislamisulistya&theme=dark)](https://git.io/streak-stats)
+### 📌 Featured Open-Source Projects
 
-## Languages
-<p>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**sitasia**](https://github.com/yudhaislamisulistya/sitasia) | Fast, offline-first scientific reference & citation manager | `Rust` · `Axum` · `Tauri v2` · `Svelte 5` |
+| [**quality-aware-lightweight-multimodal-bp**](https://github.com/yudhaislamisulistya/quality-aware-lightweight-multimodal-bp) | Participant-independent ECG/PPG blood pressure research with matched quality & cross-fitted risk fusion | `Python` · `Multimodal ML` |
 
-<img src="https://img.shields.io/badge/JavaScript-282C34?logo=javascript&logoColor=F7DF1E" alt="JavaScript logo" title="JavaScript" height="35" />
+<img src="./assets/glow-divider.svg" width="100%" alt="divider" />
 
-<img src="https://img.shields.io/badge/Php-282C34?logo=Php&logoColor=777BB4" alt="Php logo" title="Php" height="35" />
+## 🧰 Tech Stack & Tools
 
-<img src="https://img.shields.io/badge/Java-282C34?logo=Java&logoColor=ED8B00" alt="Java logo" title="Java" height="35" />
+<div align="center">
 
-<img src="https://img.shields.io/badge/Python-282C34?logo=Python&logoColor=3776AB" alt="Python logo" title="Python" height="35" />
+#### Languages
+<img src="https://skillicons.dev/icons?i=py,js,ts,rust,go,php,java,cpp,dart&theme=dark" alt="Programming Languages" />
 
-<img src="https://img.shields.io/badge/C%2B%2B-282C34?logo=C%2B%2B&logoColor=00599C" alt="C%2B%2B logo" title="C%2B%2B" height="35" />
+#### Frameworks & ML
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,react,svelte,flutter,tauri,jquery,pytorch,tensorflow&theme=dark" alt="Frameworks and ML" />
+<br />
+<img src="https://img.shields.io/badge/CodeIgniter-0F172A?style=for-the-badge&logo=codeigniter&logoColor=EF4223" alt="CodeIgniter" />
 
-<img src="https://img.shields.io/badge/Dart-282C34?logo=Dart&logoColor=0175C2" alt="Dart logo" title="Dart" height="35" />
+#### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,apple,windows,linux&theme=dark" alt="Tools and Platforms" />
+<br />
+<img src="https://img.shields.io/badge/Google_Colab-0F172A?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" alt="Google Colab" />
+<img src="https://img.shields.io/badge/Kaggle-0F172A?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
 
+</div>
+
+<img src="./assets/glow-divider.svg" width="100%" alt="divider" />
+
+## 📊 GitHub Analytics & Activity
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yudhaislamisulistya/yudhaislamisulistya/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yudhaislamisulistya/yudhaislamisulistya/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/yudhaislamisulistya/yudhaislamisulistya/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+### 📈 Stats & Top Languages
+
+<p align="center">
+  <img height="185" src="https://github-readme-stats-fast.vercel.app/api?username=yudhaislamisulistya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0&ring_color=38BDF8" alt="Yudha Islami Sulistya GitHub Stats" />
+  <img height="185" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yudhaislamisulistya&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Yudha Islami Sulistya Top Languages" />
 </p>
 
-## Framework
-<p>
+### 🔥 Streak Stats
 
-<img src="https://img.shields.io/badge/Laravel-282C34?logo=Laravel&logoColor=FF2D20" alt="Laravel logo" title="Laravel" height="35" />
-
-<img src="https://img.shields.io/badge/Codeigniter-282C34?logo=Codeigniter&logoColor=FF2D20" alt="Codeigniter logo" title="Codeigniter" height="35" />
-
-<img src="https://img.shields.io/badge/Node.js-282C34?logo=Node.js&logoColor=43853D" alt="Node.js logo" title="Node.js" height="35" />
-
-<img src="https://img.shields.io/badge/React-282C34?logo=React&logoColor=61DAFB" alt="React logo" title="React" height="35" />
-
-<img src="https://img.shields.io/badge/Jquery-282C34?logo=Jquery&logoColor=0769AD" alt="Jquery logo" title="Jquery" height="35" />
-
-<img src="https://img.shields.io/badge/Flutter-282C34?logo=Flutter&logoColor=02569B" alt="Flutter logo" title="Flutter" height="35" />
-
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=yudhaislamisulistya&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" alt="Yudha Islami Sulistya GitHub Streak" />
+  </a>
 </p>
 
-## Development Tools
-<p>
+### 🧭 Profile Summary & Coding Rhythm
 
-<img src="https://img.shields.io/badge/Git-282C34?logo=Git&logoColor=F34E68" alt="Git logo" title="Git" height="35" />
-
-<img src="https://img.shields.io/badge/Github-282C34?logo=Github&logoColor=white" alt="Github logo" title="Github" height="35" />
-
-<img src="https://img.shields.io/badge/Visual_Studio_Code-282C34?logo=visual%20studio%20code&logoColor=0078D4" alt="Visual_Studio_Code logo" title="Visual_Studio_Code" height="35" />
-
-<img src="https://img.shields.io/badge/Colab-282C34?logo=googlecolab&logoColor=F9AB00" alt="Colab logo" title="Colab" height="35" />
-
-<img src="https://img.shields.io/badge/Kaggle-282C34?logo=kaggle&logoColor=white" alt="Colab logo" title="Colab" height="35" />
-
-<img src="https://img.shields.io/badge/Android_Studio-282C34?logo=android-studio&logoColor=3DDC84" alt="Android Studio logo" title="Android Studio" height="35" />
-
-<img src="https://img.shields.io/badge/Figma-282C34?logo=Figma&logoColor=F24E1E" alt="Figma logo" title="Figma" height="35" />
-
-<img src="https://img.shields.io/badge/Postman-282C34?logo=Postman&logoColor=F24E1E" alt="Postman logo" title="Postman" height="35" />
-
+<p align="center">
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yudhaislamisulistya&theme=tokyonight" alt="GitHub Profile Summary Details" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yudhaislamisulistya&theme=tokyonight&utcOffset=7" alt="Productive Coding Time (WIB)" />
 </p>
 
-## Operation System
+### ⚡ Contribution Activity Graph
 
-<p>
-
-<img src="https://img.shields.io/badge/mac%20os-282C34?logo=apple&logoColor=white" alt="mac%20os logo" title="mac%20os" height="35" />
-
-<img src="https://img.shields.io/badge/Windows-282C34?logo=Windows&logoColor=0078D6" alt="Windows logo" title="Windows" height="35" />
-
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yudhaislamisulistya&bg_color=0D1117&color=E2E8F0&line=38BDF8&point=06B6D4&area=true&area_color=1E3A8A&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
 
-
-
-
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=120&section=footer&text=Thanks%20for%20visiting!%20Let's%20build%20something%20great.&fontSize=18&fontColor=E2E8F0&animation=fadeIn&fontAlignY=70" width="100%" alt="Footer waving banner" />
+</div>
